@@ -1,0 +1,28 @@
+{
+  "slug": "mercado-pago-split-mdr-liberation-auditor",
+  "name": "Mercado Pago Split & MDR Liberation Auditor",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • Settlement Reconciliation & Fee Optimization",
+  "pitch_summary": "Automates the exact matching of Mercado Pago gross collections against variable D+0, D+14, and D+30 net liberation liquidity, detecting MDR variances and marketplace split leakage.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "sync_mercadopago_settlements",
+    "calculate_liberation_margin",
+    "audit_marketplace_splits"
+  ],
+  "sample_payload": {
+    "merchant_id": "MP_BR_99834102",
+    "collection_id": 8943210984,
+    "gross_amount": 1500.0,
+    "payment_method_id": "pix",
+    "liberation_term_days": 0,
+    "contracted_madr_rate": 0.99,
+    "simulate_split": true
+  },
+  "scopes": [
+    "read",
+    "write",
+    "offline_access"
+  ],
+  "payment_url": "https://buy.stripe.com/eVq6oJfIBg8G2pS9sf9N51W"
+}
